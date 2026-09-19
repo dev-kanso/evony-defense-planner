@@ -1,0 +1,15 @@
+/* Evony Defense Action Planner — page styles.
+   Base look (colors, header, panels, buttons, forms, tables, badges,
+   notices, footer, etc.) now lives in the shared Evony Tools design
+   system, vendored locally at assets/theme.css so this repository
+   stays independently deployable on GitHub Pages. */
+@import url("../assets/theme.css");
+
+/* ---------- Tool-specific ---------- */
+
+/* Numeric costs/increments in the results tables read as data, not
+   brand copy — right-align cells marked with the shared .num helper
+   (see assets/theme.css) for easier column scanning. */
+.grid-table td.num {
+  text-align: right;
+}
