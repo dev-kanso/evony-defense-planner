@@ -8,25 +8,29 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="assets/theme.css?v=3">
+<link rel="stylesheet" href="css/styles.css?v=3">
 </head>
 <body>
 
-<header class="legacy-header">
-  <a class="back-home" href="https://dev-kanso.github.io/evony-tools/">&larr; Return to Evony Tools</a>
-  <h1>🛡️ Defense Action Planner</h1>
-  <p class="subtitle">Find your highest-value next defense improvement</p>
+<header class="site-header">
+  <div class="banner">
+    <a class="brand" href="https://dev-kanso.github.io/evony-tools/">
+      <span class="brand-icon" aria-hidden="true">🏰</span>
+      <span class="brand-text">Evony Tools</span>
+    </a>
+    <h1 class="brand-sub">Defense Planner</h1>
+  </div>
+  <nav class="site-nav" aria-label="Primary">
+    <a href="https://dev-kanso.github.io/evony-resource-advisor/">Resource Advisor</a>
+    <a href="#" class="active" aria-current="page">Defense Planner</a>
+    <a href="https://dev-kanso.github.io/evony-prestige-tracker/">Prestige Tracker</a>
+    <a href="https://dev-kanso.github.io/evony-boss-predictor/">Boss Predictor</a>
+  </nav>
 </header>
 
-<nav class="site-nav" aria-label="Evony Tools ecosystem">
-  <a href="https://dev-kanso.github.io/evony-tools/">Home</a>
-  <a href="https://dev-kanso.github.io/evony-resource-advisor/">Resource Advisor</a>
-  <a href="#" class="active" aria-current="page">Defense Planner</a>
-  <a href="https://dev-kanso.github.io/evony-prestige-tracker/">Prestige Tracker</a>
-  <a href="https://dev-kanso.github.io/evony-boss-predictor/">Boss Predictor</a>
-</nav>
-
 <main>
+  <p class="page-title">Find your highest-value next defense improvement</p>
   <div id="notice-bar" class="notice" style="display:none;"></div>
 
   <div class="panel">
