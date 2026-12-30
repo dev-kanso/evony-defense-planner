@@ -3,8 +3,8 @@
 A static, browser-only web version of the **Evony Defense Action Planner v5.4** Google Apps
 Script. It answers one question: *what should I improve next, and what will it cost?*
 
-Live site: https://warden-cmyk.github.io/evony-defense-planner/
-Part of: [Evony Tools](https://warden-cmyk.github.io/evony-tools/)
+Live site: https://dev-kanso.github.io/evony-defense-planner/
+Part of: [Evony Tools](https://dev-kanso.github.io/evony-tools/)
 
 Every score this tool produces is a **planning heuristic**, not an official Evony combat
 formula, and nothing here is an authoritative Evony cost table — seed/reference values are
@@ -75,7 +75,7 @@ sequential roadmap state isolation/recalculation.
 
 Plain static site — no build step. It deploys directly from the repository root with GitHub
 Pages (Settings → Pages → *Deploy from a branch* → `main` / `/ (root)`), and is served at
-`https://warden-cmyk.github.io/evony-defense-planner/`. All asset references (`css/`, `js/`,
+`https://dev-kanso.github.io/evony-defense-planner/`. All asset references (`css/`, `js/`,
 `assets/`) are relative, so the page works correctly at that path. The `.nojekyll` file makes
 GitHub Pages serve the folders as-is.
 
